@@ -15,7 +15,7 @@ jobs:
         steps:
             - name: Checkout code
             uses: actions/checkout@v4
-
+            
             - name: Set up Python
             uses: actions/setup-python@4
             with: 
@@ -40,5 +40,3 @@ jobs:
 
             - name: Fail if below threshold
             run: coverage report --fail-under=90
-
-
